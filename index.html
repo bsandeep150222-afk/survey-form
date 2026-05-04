@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>survey form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="stle.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1 id="title" class="text-center">restaurant feed back</h1>
+        <p id="description" class="description text-center">
+          thank you for taking the time to help us improve
+        </p>
+      </header>
+      <form action="#" id="survey-form">
+        <div class="form-group">
+          <label for="name" id="name-label">name</label>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            class="form-control"
+            placeholder="enter you name"
+            required
+          />
+          <div class="form-group">
+            <label for="name" id="name-label">email</label>
+            <input
+              type="emali"
+              name="email"
+              id="email"
+              class="form-control"
+              placeholder="enter your email"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="name" id="name-label">age</label>
+            <input
+              type="number"
+              name="age"
+              id="age"
+              class="form-control"
+              placeholder="enter your age"
+              min="10"
+              max="99"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <p>how many of you dinning</p>
+            <select
+              name="role"
+              id="dropdown"
+              class="form-control"
+              style="height: 40px"
+              required
+            >
+              <option disabled selected value>Select Group size</option>
+              <option value="individual">individual(one person)</option>
+              <option value="couple">couple</option>
+              <option value="smallgroup">Small Group(3-4 people)</option>
+              <option value="largegroup">
+                Large Group(more than 4 people)
+              </option>
+              <option value="prefernot">prefer not to say</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <p>Would you recommend our restaurant to a friend?</p>
+            <label>
+              <input
+                name="user-recommend"
+                value="definitely"
+                type="radio"
+                class="input-radio"
+                checked
+              />
+              Definitely</label
+            >
+            <label>
+              <input
+                name="user-recommend"
+                value="maybe"
+                type="radio"
+                class="input-radio"
+              />Maybe
+            </label>
+
+            <label>
+              <input
+                name="user-recommend"
+                value="not-sure"
+                type="radio"
+                class="input-radio"
+              />
+              Not sure
+            </label>
+          </div>
+          <div class="form-group">
+            <p>What is your favorite feature of our restaurant?</p>
+            <select
+              id="most-like"
+              name="mostLike"
+              class="form-control"
+              style="height: 40px"
+              required
+            >
+              <option disabled selected value>Select an option</option>
+              <option value="food">Food</option>
+              <option value="ambience">Ambience</option>
+              <option value="service">Service</option>
+              <option value="menu">Menu</option>
+              <option value="prices">Prices&Offers</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <p>
+              what would us like to see improve
+              <span class="clue">(check all that applies)</span>
+            </p>
+            <label
+              ><input
+                name="prefer"
+                value="Food"
+                type="checkbox"
+                class="input-checkbox"
+              />Food</label
+            >
+            <label
+              ><input
+                name="prefer"
+                value="ambience"
+                type="checkbox"
+                class="input-checkbox"
+              />ambience</label
+            >
+            <label
+              ><input
+                name="prefer"
+                value="service time"
+                type="checkbox"
+                class="input-checkbox"
+              />service time</label
+            >
+            <label
+              ><input
+                name="prefer"
+                value="service staff quality"
+                type="checkbox"
+                class="input-checkbox"
+              />service staff quality</label
+            >
+            <label
+              ><input
+                name="prefer"
+                value="menu"
+                type="checkbox"
+                class="input-checkbox"
+              />menu</label
+            >
+            <label
+              ><input
+                name="prefer"
+                value="prices and Offers"
+                type="checkbox"
+                class="input-checkbox"
+              />prices and Offers</label
+            >
+          </div>
+          <div class="form-group">
+            <p>any comments or suggestion?</p>
+            <textarea
+              id="comments"
+              class="input-textarea"
+              name="comments"
+              placeholder="enter your comments"
+            ></textarea>
+          </div>
+          <div class="form-group">
+            <button type="submit" id="submit" class="submit-button">
+              submit 4
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+    <div class="brands">
+      <div class="small-container">
+        <div class="row">
+          <div class="col-5">
+            <img src="images/logo-godrej.png" alt="logo" />
+          </div>
+          <div class="col-5"><img src="images/logo-oppo.png" alt="logo" /></div>
+          <div class="col-5">
+            <img src="images/logo-coca-cola.png" alt="logo" />
+          </div>
+          <div class="col-5">
+            <img src="images/logo-paypal.png" alt="logo" />
+          </div>
+          <div class="col-5">
+            <img src="images/logo-philips.png" alt="logo" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="footer-col-1">
+            <h3>download our app</h3>
+            <p>download app for adroid and ios mobile phone</p>
+            <div class="app-logo">
+              <img src="play-store.png" alt="app" /><img
+                src="app-store.png"
+                alt="app"
+              />
+            </div>
+          </div>
+          <div class="footer-col-2"></div>
+          <div class="footer-col-3">
+            <h3>use full iinks</h3>
+            <ul>
+              <li>coupons</li>
+              <li>blog posts</li>
+              <li>written policy</li>
+              <li>join affiliate</li>
+            </ul>
+          </div>
+          <div class="footer-col-4">
+            <h3>follow us on :-</h3>
+            <ul>
+              <li>youtube</li>
+              <li>x</li>
+              <li>facebook</li>
+              <li>instagram</li>
+              <li>linkedin</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Ion Icons Import-->
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
